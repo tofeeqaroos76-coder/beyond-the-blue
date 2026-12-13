@@ -1,6 +1,6 @@
 import {millFloor} from './uplands.js'
 import {footLevel} from './footpath.js'
-import {beaconFloor} from './beacon.js'
+import {beaconFloor} from './lighthouse.js'
 import * as villageGeometry from './villages.js'
 import * as marinaGeometry from './marina.js'
 import { Vector3, MathUtils } from './three.module.js'
